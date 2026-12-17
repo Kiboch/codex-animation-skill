@@ -72,3 +72,17 @@ Create original characters and stories. Do not copy protected characters, propri
 ## License
 
 MIT. See [LICENSE](LICENSE). Third-party assets and software retain their own licenses.
+
+## npm commands
+
+Node.js 18+ and Python 3.10+ are required. npm is used as a cross-platform command runner; the animation pipeline itself remains Python/Blender-based.
+
+```bash
+npm ci
+npm run validate
+npm test
+npm run check:environment
+npm run check:all
+```
+
+The commands call the existing Python validation, test, and environment-check scripts. Install Python dependencies first with `python -m pip install -r requirements.txt pytest` (on Windows, use `py -m pip` if needed). No Node packages are required.
