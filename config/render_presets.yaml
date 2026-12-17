@@ -1,0 +1,47 @@
+# Starting points only. The environment checker and test render take priority.
+profiles:
+  lite:
+    description: "Low RAM or integrated graphics"
+    engine: "BLENDER_EEVEE_NEXT"
+    resolution: [854, 480]
+    resolution_percentage: 50
+    samples: 8
+    texture_max_dimension: 1024
+    volumetrics: false
+    motion_blur: false
+    denoise: false
+    render_one_shot_at_a_time: true
+  standard:
+    engine: "BLENDER_EEVEE_NEXT"
+    resolution: [1280, 720]
+    resolution_percentage: 75
+    samples: 16
+    texture_max_dimension: 2048
+    volumetrics: false
+    motion_blur: false
+    denoise: false
+    render_one_shot_at_a_time: true
+  high:
+    engine: "BLENDER_EEVEE_NEXT"
+    resolution: [1920, 1080]
+    resolution_percentage: 100
+    samples: 32
+    texture_max_dimension: 4096
+    volumetrics: true
+    motion_blur: true
+    denoise: false
+    render_one_shot_at_a_time: true
+  ultra:
+    engine: "BLENDER_CYCLES"
+    resolution: [3840, 2160]
+    resolution_percentage: 100
+    samples: 128
+    texture_max_dimension: 8192
+    volumetrics: true
+    motion_blur: true
+    denoise: true
+    render_one_shot_at_a_time: true
+formats:
+  landscape: [1920, 1080]
+  portrait: [1080, 1920]
+  square: [1080, 1080]
