@@ -12,6 +12,14 @@ An adaptive, end-to-end filmmaking skill for OpenAI Codex. It helps plan and pro
 - Automated checks, bounded error-repair loops, and post-fix retesting.
 - Asset provenance and licensing guidance.
 
+## Support this project
+
+If this skill saves you time or helps your creative work, you can support its continued development with a voluntary donation.
+
+[**Donate securely with PayPal**](https://www.paypal.com/ncp/payment/QRYSVU699QSMA)
+
+Donations are optional and do not unlock features or change the MIT licence. Thank you for supporting independent open-source development!
+
 ## Install in Codex
 
 Clone this repository and place the skill folder in your Codex skills directory. For a project-local skill, copy the repository folder into:
