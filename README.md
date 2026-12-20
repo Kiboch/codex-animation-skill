@@ -36,6 +36,17 @@ npm run check:all
 
 On macOS or Linux, activate the environment with `source .venv/bin/activate`. The checks validate the skill files, run the test suite, and report local tools and hardware. They do not render a film. Render ability depends on the Blender install, assets, and computer.
 
+## Motion demo
+
+![Animated three-scene motion study](assets/screenshots/three-scenes-motion.gif)
+
+This short, silent 1280x720 animation was rendered locally from the supplied three-scene image. The reproducible FFmpeg example is `examples/animate_triptych.py`; its source image is in `examples/assets/`.
+
+```powershell
+python examples/animate_triptych.py examples/assets/three-scenes.png examples/exports/three-scenes-motion.mp4 --gif assets/screenshots/three-scenes-motion.gif
+```
+
+The MP4 is attached to the [v1.2.0 release](https://github.com/Kiboch/codex-animation-skill/releases/download/v1.2.0/three-scenes-motion.mp4).
 ## What it covers
 
 - Original story, script, storyboard, and shot planning.
