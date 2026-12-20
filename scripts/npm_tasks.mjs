@@ -4,9 +4,10 @@ import process from "node:process";
 const task = process.argv[2] ?? "all";
 const isWindows = process.platform === "win32";
 const pythonCandidates = isWindows
-  ? [{ command: "py", prefix: ["-3"] }, { command: "python", prefix: [] }]
+  ? (process.env.VIRTUAL_ENV
+      ? [{ command: "python", prefix: [] }, { command: "py", prefix: ["-3"] }]
+      : [{ command: "py", prefix: ["-3"] }, { command: "python", prefix: [] }])
   : [{ command: "python3", prefix: [] }, { command: "python", prefix: [] }];
-
 function run(command, args) {
   const result = spawnSync(command, args, { stdio: "inherit", shell: false });
   if (result.error?.code === "ENOENT") return { missing: true };

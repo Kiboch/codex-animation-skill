@@ -1,51 +1,52 @@
 <div align="center">
 
+<img src="assets/branding/logo.svg" width="96" alt="Codex Animation Skill logo">
+
 # Codex Animation Skill
 
 **Plan, create, and deliver original animated films with Codex.**
 
 </div>
 
-An end-to-end filmmaking skill for OpenAI Codex, covering story development, Blender production, sound, editing, rendering, and quality checks.
+An end-to-end filmmaking workflow for OpenAI Codex: from a story brief and storyboard to Blender scenes, sound, editing, rendering, and final checks.
 
-## What it helps with
+## Use the skill
 
-- Scripts, storyboards, shot plans, and original visual direction.
-- Blender scenes, characters, cameras, lighting, and motion.
-- Dialogue, Foley, music, sound effects, and editorial workflows.
-- Landscape, portrait, square, and custom delivery formats.
-- Hardware-aware render plans, validation, and asset licensing records.
+1. Clone this repository into your project or user Codex skills directory. For a project-local install, place it at `.codex/skills/codex-animation-skill/`.
+2. Open your film project in Codex and ask it to use this skill.
+3. Give Codex the subject, duration, aspect ratio, audience, and delivery format. Ask it to inspect the local hardware and tools before creating anything.
 
-## Install
+Example prompt:
 
-Clone this repository and place it in a Codex skills directory. For a project-local install:
+> Use the Codex Animation Skill. Inspect this computer and available assets, then plan an original 6-second 16:9 Blender animation. Render a small preview first, verify the video and audio, and save the project, preview, final export, and QA report under `film-project/`.
 
-```text
-.codex/skills/codex-animation-skill/
-```
+Keep `SKILL.md` at the root of the skill folder. You can also ask Codex to read this repository's `SKILL.md` directly.
 
-Keep `SKILL.md` at the root of the skill folder. You can also ask Codex to read this repository’s `SKILL.md` directly.
+## Local setup and checks
 
-## Requirements
+Requires Python 3.10 or later. Blender 4.x is recommended for production; FFmpeg and ffprobe are used for assembly and media verification. Blender's `bpy` module is included with Blender; run Blender scripts with Blender's own executable.
 
-- Python 3.10 or later; Python 3.11 or 3.12 recommended.
-- Blender 4.x for 3D production.
-- FFmpeg and ffprobe for assembly and media checks.
-- Optional Python packages listed in `requirements.txt`.
-
-The skill provides instructions and helper scripts, not a rendering engine. Results depend on installed software, assets, and hardware.
-
-## Validate
-
-```bash
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements-dev.txt
 npm ci
 npm run check:all
 ```
 
-Node.js 18+ is used as a command runner; the animation tools remain Python and Blender based. Install the Python dependencies from `requirements.txt` before running checks.
+On macOS or Linux, activate the environment with `source .venv/bin/activate`. The checks validate the skill files, run the test suite, and report local tools and hardware. They do not render a film. Render ability depends on the Blender install, assets, and computer.
 
-## License and assets
+## What it covers
 
-The skill is MIT licensed; see [LICENSE](LICENSE). Third-party software and media keep their own licenses. Use original or properly licensed characters, audio, images, models, and textures, and record external assets in the film’s manifest.
+- Original story, script, storyboard, and shot planning.
+- Blender scenes, characters, motion, cameras, lighting, and performance tiers.
+- Dialogue, Foley, music, sound effects, editing, and delivery formats.
+- Output verification, bounded error repair, and asset-license records.
 
-[Support the project with PayPal](https://www.paypal.com/ncp/payment/QRYSVU699QSMA) — donations are optional and do not unlock features.
+Each film should keep its brief, assets, Blender project, renders, exports, and QA report together. Follow the project structure and handoff checklist in `SKILL.md`.
+
+## License and support
+
+MIT licensed; see [LICENSE](LICENSE). External media and software retain their own licenses. Use original or properly licensed material and record its source and license in the film's asset manifest.
+
+[Support the project with PayPal](https://www.paypal.com/ncp/payment/QRYSVU699QSMA) - donations are optional and do not unlock features.
