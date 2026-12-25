@@ -1,9 +1,6 @@
 # codex-animation-explainer 2.0
 
-<video controls width="100%">
-  <source src="https://raw.githubusercontent.com/Kiboch/codex-animation-skill/main/assets/demo.mp4" type="video/mp4">
-  <a href="https://github.com/Kiboch/codex-animation-skill/blob/main/assets/demo.mp4">Download the demo video</a>
-</video>
+[▶ Play the demo video](https://github.com/Kiboch/codex-animation-skill/blob/main/assets/demo.mp4) · [Download the MP4](https://raw.githubusercontent.com/Kiboch/codex-animation-skill/main/assets/demo.mp4)
 
 
 A Codex skill that turns a short storyboard into an animated MP4, on Windows, macOS or Linux.
