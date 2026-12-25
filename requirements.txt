@@ -1,7 +1,1 @@
-# Optional helpers. Blender's bpy module is supplied by Blender itself.
-Pillow>=10.0
-PyYAML>=6.0
-numpy>=1.24
-opencv-python-headless>=4.8
-imageio>=2.34
-imageio-ffmpeg>=0.5
+edge-tts>=6.1

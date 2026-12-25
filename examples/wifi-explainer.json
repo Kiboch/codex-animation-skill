@@ -1,0 +1,10 @@
+{
+  "title": "How Wi-Fi works",
+  "voice": "en-US-AriaNeural",
+  "scenes": [
+    { "style": "stickman", "action": "walk", "heading": "How does Wi-Fi work?", "narration": "Ever wondered how your phone gets online without a single cable?" },
+    { "style": "robot-3d", "heading": "Data becomes radio", "narration": "Your router turns data into radio waves and sends them around the room.", "points": ["Router", "Radio waves", "Your phone"] },
+    { "style": "cartoon-2d", "heading": "Two common bands", "narration": "Lower frequencies reach further. Higher frequencies can carry data faster.", "points": ["2.4 GHz: longer range", "5 GHz: more speed"] },
+    { "style": "toon-3d", "action": "cheer", "heading": "That is Wi-Fi", "narration": "Invisible, quick, and all around you." }
+  ]
+}

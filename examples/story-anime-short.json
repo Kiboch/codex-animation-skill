@@ -1,0 +1,11 @@
+{
+  "title": "Three study habits",
+  "size": "1080x1920",
+  "style": "anime",
+  "voice": "en-US-AriaNeural",
+  "scenes": [
+    { "action": "wave", "heading": "Study smarter", "narration": "Here are three habits that make studying stick." },
+    { "heading": "Try this", "narration": "Test yourself, space it out, and sleep well.", "points": ["Test yourself", "Space it out", "Sleep well"] },
+    { "action": "cheer", "heading": "You can do it", "narration": "Start with just one today." }
+  ]
+}

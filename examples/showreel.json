@@ -1,0 +1,17 @@
+{
+  "title": "showreel",
+  "size": "1280x720",
+  "fps": 24,
+  "captions": true,
+  "scenes": [
+    { "style": "stickman", "seconds": 3, "heading": "Stickman", "narration": "Hand drawn stick figures explain your idea.", "points": ["Simple", "Clear", "Fun"] },
+    { "style": "cartoon-2d", "seconds": 3, "heading": "Flat 2D cartoon", "narration": "Bold shapes and bouncy cards.", "points": ["Bright colors", "Smooth motion", "Friendly host"] },
+    { "style": "anime", "seconds": 3, "heading": "Anime host", "narration": "A cel shaded host who talks along.", "points": ["Big eyes", "Speed lines", "Sparkles"] },
+    { "style": "robot-3d", "seconds": 3, "action": "wave", "heading": "3D robot", "narration": "A friendly robot presents your points.", "points": ["Glowing face", "Soft shadows", "Built in code"] },
+    { "style": "toon-3d", "seconds": 3, "action": "wave", "heading": "Soft 3D character", "narration": "Warm light and round shapes.", "points": ["Big eyes", "Squash and stretch", "Cozy world"] },
+    { "style": "flat-cosmos", "seconds": 3, "heading": "Flat cosmos", "narration": "Science topics, out in space.", "points": ["Orbits", "Light", "Stars"] },
+    { "style": "geo-globe", "seconds": 4, "heading": "Lisbon to Singapore", "narration": "About eleven thousand nine hundred kilometres.", "from": { "name": "Lisbon", "lat": 38.7223, "lon": -9.1393 }, "to": { "name": "Singapore", "lat": 1.3521, "lon": 103.8198 } },
+    { "style": "crime-dossier", "seconds": 3, "heading": "The missing hour", "narration": "Clues appear one by one.", "points": ["21:40 A van is seen", "22:05 Lights go out", "22:40 The call"] },
+    { "style": "product-launch", "seconds": 3, "heading": "Introducing Orbit", "subheading": "Example product", "narration": "Launch videos with a call to action.", "points": ["One tap setup", "Works offline", "Private by design"], "cta": "Try it free" }
+  ]
+}

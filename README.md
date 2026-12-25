@@ -1,63 +1,41 @@
-<div align="center">
+# codex-animation-explainer 2.0
 
-<img src="assets/branding/logo.svg" width="96" alt="Codex Animation Skill logo">
+A Codex skill that turns a short storyboard into an animated MP4, on Windows, macOS or Linux.
 
-# Codex Animation Skill
+Styles: stickman, flat 2D, anime, 3D robot, soft 3D character, space, globe route, crime dossier, product launch.
 
-**Plan, create, and deliver original animated films with Codex.**
+## Needs
+Node.js 18+, FFmpeg, and (only for voice-over) Python 3.8+.
+FFmpeg: `winget install Gyan.FFmpeg`, `brew install ffmpeg` or `sudo apt install ffmpeg`.
 
-</div>
+## Install
+Unzip the folder to `~/.agents/skills/codex-animation-explainer`
+(Windows: `%USERPROFILE%\.agents\skills\codex-animation-explainer`), or into `.agents/skills/` inside one project.
 
-An end-to-end filmmaking workflow for OpenAI Codex: from a story brief and storyboard to Blender scenes, sound, editing, rendering, and final checks.
-
-## Use the skill
-
-1. Clone this repository into your project or user Codex skills directory. For a project-local install, place it at `.codex/skills/codex-animation-skill/`.
-2. Open your film project in Codex and ask it to use this skill.
-3. Give Codex the subject, duration, aspect ratio, audience, and delivery format. Ask it to inspect the local hardware and tools before creating anything.
-
-Example prompt:
-
-> Use the Codex Animation Skill. Inspect this computer and available assets, then plan an original 6-second 16:9 Blender animation. Render a small preview first, verify the video and audio, and save the project, preview, final export, and QA report under `film-project/`.
-
-Keep `SKILL.md` at the root of the skill folder. You can also ask Codex to read this repository's `SKILL.md` directly.
-
-## Local setup and checks
-
-Requires Python 3.10 or later. Blender 4.x is recommended for production; FFmpeg and ffprobe are used for assembly and media verification. Blender's `bpy` module is included with Blender; run Blender scripts with Blender's own executable.
-
-```powershell
-py -3 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements-dev.txt
-npm ci
-npm run check:all
+```
+cd <that folder>
+npm run setup
+python -m pip install -r requirements.txt    (voice-over only; use python3 on macOS/Linux)
+npm run doctor
+npm test
 ```
 
-On macOS or Linux, activate the environment with `source .venv/bin/activate`. The checks validate the skill files, run the test suite, and report local tools and hardware. They do not render a film. Render ability depends on the Blender install, assets, and computer.
+Restart Codex, then ask: *Use $codex-animation-explainer to make a 30 second anime Short about study habits.*
 
-## Motion demo
-
-![Animated three-scene motion study](assets/screenshots/three-scenes-motion.gif)
-
-This short, silent 1280x720 animation was rendered locally from the supplied three-scene image. The reproducible FFmpeg example is `examples/animate_triptych.py`; its source image is in `examples/assets/`.
-
-```powershell
-python examples/animate_triptych.py examples/assets/three-scenes.png examples/exports/three-scenes-motion.mp4 --gif assets/screenshots/three-scenes-motion.gif
+## Use without Codex
+```
+node scripts/make.js examples/showreel.json
+node scripts/make.js examples/wifi-explainer.json --sheet
 ```
 
-The MP4 is attached to the [v1.2.0 release](https://github.com/Kiboch/codex-animation-skill/releases/download/v1.2.0/three-scenes-motion.mp4).
-## What it covers
+## Changed from the earlier explainer README
+- One Node command replaces the bash `assemble.sh`, so no Unix shell is needed.
+- Render and encode share one frame rate, and no old frame files can leak into a new video.
+- Word timings are requested explicitly (edge-tts 7.2+ sends sentence timings by default).
+- Captions are drawn by the engine, so FFmpeg does not need subtitle support.
+- Video is converted and tagged as BT.709.
+- Frames repeat exactly on one computer and browser; different computers may differ slightly (fonts).
+- The Lisbon to Singapore distance is about 11,880 km (computed), not 10,780 km.
 
-- Original story, script, storyboard, and shot planning.
-- Blender scenes, characters, motion, cameras, lighting, and performance tiers.
-- Dialogue, Foley, music, sound effects, editing, and delivery formats.
-- Output verification, bounded error repair, and asset-license records.
-
-Each film should keep its brief, assets, Blender project, renders, exports, and QA report together. Follow the project structure and handoff checklist in `SKILL.md`.
-
-## License and support
-
-MIT licensed; see [LICENSE](LICENSE). External media and software retain their own licenses. Use original or properly licensed material and record its source and license in the film's asset manifest.
-
-[Support the project with PayPal](https://www.paypal.com/ncp/payment/QRYSVU699QSMA) - donations are optional and do not unlock features.
+## What has been tested
+Tested on Linux with the built-in 3D renderer. The three.js path, the live edge-tts service, Windows and macOS have not been tested yet. Run `npm test` on your computer. If 3D looks wrong with three.js, add `--renderer lite`.

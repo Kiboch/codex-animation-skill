@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animation Explainer"
+  short_description: "Stickman, 2D, anime and 3D explainer videos from code"
+  default_prompt: "Use $codex-animation-explainer to make a 30 second explainer video."

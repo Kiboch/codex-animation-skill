@@ -1,13 +1,4 @@
+node_modules/
+out/
+*.part.mp4
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-.venv/
-venv/
-.env
-.DS_Store
-*.blend1
-*.blend2
-renders/
-exports/
