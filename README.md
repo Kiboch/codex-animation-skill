@@ -1,15 +1,14 @@
 # codex-animation-explainer 2.0
 
-A Codex skill that turns a short storyboard into an animated MP4, on Windows, macOS or Linux.
-
-Styles: stickman, flat 2D, anime, 3D robot, soft 3D character, space, globe route, crime dossier, product launch.
-
-## Demo
-
 <video controls width="100%">
   <source src="https://raw.githubusercontent.com/Kiboch/codex-animation-skill/main/assets/demo.mp4" type="video/mp4">
   <a href="https://github.com/Kiboch/codex-animation-skill/blob/main/assets/demo.mp4">Download the demo video</a>
 </video>
+
+
+A Codex skill that turns a short storyboard into an animated MP4, on Windows, macOS or Linux.
+
+Styles: stickman, flat 2D, anime, 3D robot, soft 3D character, space, globe route, crime dossier, product launch.
 
 ## Needs
 Node.js 18+, FFmpeg, and (only for voice-over) Python 3.8+.
