@@ -39,3 +39,9 @@ node scripts/make.js examples/wifi-explainer.json --sheet
 
 ## What has been tested
 Tested on Linux with the built-in 3D renderer. The three.js path, the live edge-tts service, Windows and macOS have not been tested yet. Run `npm test` on your computer. If 3D looks wrong with three.js, add `--renderer lite`.
+## Demo
+
+<video controls width="100%">
+  <source src="https://raw.githubusercontent.com/Kiboch/codex-animation-skill/main/assets/demo.mp4" type="video/mp4">
+  <a href="https://github.com/Kiboch/codex-animation-skill/blob/main/assets/demo.mp4">Download the demo video</a>
+</video>
